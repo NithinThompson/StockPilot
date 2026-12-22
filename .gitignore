@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+frontend/dist/
+
+# Maven build
+backend/target/
+
+# Environment & secrets
+.env
+*.env
+backend/.env
+frontend/.env
+
+# IDE & OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+application-local.properties
+*.log
+*.pem
+*.key
